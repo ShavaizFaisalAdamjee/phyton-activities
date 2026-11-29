@@ -1,0 +1,5 @@
+print("===== CONGRATULATIONS MESSAGE =====")
+word=input("write a word in lower case")
+big_word=word.upper()
+print("you typed:"+word)
+print("message:"+big_word+"!")
